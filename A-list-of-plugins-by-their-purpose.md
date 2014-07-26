@@ -1,5 +1,3 @@
-# A list of plugins by their purpose
-
 ## **Databases**
 #### **MongoDB**
 - **diet-mongo**: https://github.com/adamhalasz/diet-mongo
