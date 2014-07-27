@@ -3,7 +3,7 @@
 - **diet-mongo**: https://github.com/adamhalasz/diet-mongo
 
 #### **MySQL**
-- **diet-mysql**: (coming soon)
+- **diet-mysql**: https://github.com/adamhalasz/diet-mysql
 
 ## **HTML Templating**
 - **diet-ect**: https://github.com/adamhalasz/diet-ect
