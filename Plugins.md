@@ -12,6 +12,9 @@
 ## **Static File Serving**
 - **diet-static**: https://github.com/adamhalasz/diet-static
 
+## **Cookies & Sessions**
+- **diet-cookies**: https://github.com/adamhalasz/diet-cookies
+
 ## **Accounts & Authentication**
 - **diet-auth**: (coming soon)
 - **diet-mysql-accounts**: (coming soon)
