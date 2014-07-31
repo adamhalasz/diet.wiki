@@ -9,7 +9,7 @@
 - **diet-ect**: https://github.com/adamhalasz/diet-ect
 - **diet-jade**: (coming soon)
     
-## **Static File Serving**
+## **Static Files**
 - **diet-static**: https://github.com/adamhalasz/diet-static
 
 ## **Cookies & Sessions**
