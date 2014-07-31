@@ -1,5 +1,8 @@
 - Command Line Tool
-- Diet Pizza - A simple publishing tool
+   - Create a new app with `diet yourAppName`
+   - run index.js in the current directory with `diet`
+   - listen to app specific logs with `diet logs yourAppName`
+- Diet Pizza - A simple publishing tool for node.js
 - Tutorials
    - Simple Company Page
    - Form Handling
