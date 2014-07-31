@@ -1,4 +1,5 @@
 - Command Line Tool
+- Diet Pizza - A simple publishing tool
 - Tutorials
    - Simple Company Page
    - Form Handling
@@ -6,5 +7,4 @@
    - Chat with Socket.io
    - Drawing Board with Socket.io 
 - Open Plugin Directory
-- Diet Pizza - A simple publishing tool
 - New dietjs.com website
