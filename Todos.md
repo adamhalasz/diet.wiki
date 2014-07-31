@@ -2,7 +2,19 @@
    - Create a new app with `diet yourAppName`
    - run index.js in the current directory with `diet`
    - listen to app specific logs with `diet logs yourAppName`
+- **Basic Plugins**
+   - diet-mysql-accounts
+   - diet-mongo-accounts
+   - diet-formidable
+   - diet-email
 - **Diet Pizza** - A simple publishing tool for node.js
+   - WYSIYG Editor
+   - Posts
+   - Categories
+   - Tags
+   - MongoDB
+   - Post Revision History
+   - Author Accounts
 - **Tutorials**
    - Simple Company Page
    - Form Handling
