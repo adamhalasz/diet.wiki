@@ -1,6 +1,7 @@
 ## **Databases**
 #### **MongoDB**
 - **diet-mongo**: https://github.com/adamhalasz/diet-mongo
+- **diet-mongoose**: https://github.com/adamhalasz/diet-mongoose
 
 #### **MySQL**
 - **diet-mysql**: https://github.com/adamhalasz/diet-mysql
