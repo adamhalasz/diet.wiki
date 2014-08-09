@@ -22,7 +22,7 @@
 - **diet-mongo-accounts**: (coming soon)
 
 ## **Email**
-- **diet-email**: (coming soon)
+- **diet-mail**: https://github.com/adamhalasz/diet-mail
 
 ## **Real-Time**
 - **diet-socket-io**: (coming soon)
