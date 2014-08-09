@@ -20,6 +20,7 @@
    - Form Handling
    - File Uploading
    - Chat with Socket.io
+   - Running multiple separated diet apps with different domains.
    - Drawing Board with Socket.io 
 - **Open Plugin Directory**
 - **New dietjs.com website**
