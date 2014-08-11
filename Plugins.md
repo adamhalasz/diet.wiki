@@ -17,7 +17,7 @@
 - **diet-cookies**: https://github.com/adamhalasz/diet-cookies
 
 ## **Accounts & Authentication**
-- **diet-auth**: (coming soon)
+- **diet-auth**: https://github.com/adamhalasz/diet-auth
 - **diet-mysql-accounts**: (coming soon)
 - **diet-mongo-accounts**: (coming soon)
 
