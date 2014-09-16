@@ -24,12 +24,6 @@
 ## **Email**
 - **diet-mail**: https://github.com/adamhalasz/diet-mail
 
-## **Real-Time**
-- **diet-socket-io**: (coming soon)
-
-## **File Upload**
-- **diet-formidable**: (coming soon)
-
 ## **Image Processing**
 - **diet-gm**: (coming soon)
 - **diet-imagemagick**: (coming soon)
