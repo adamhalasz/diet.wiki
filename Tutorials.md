@@ -1,1 +1,0 @@
-A list of tutorials for diet.js:
