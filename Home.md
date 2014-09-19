@@ -5,7 +5,7 @@
 - [Writing Diet Plugins](https://github.com/adamhalasz/diet/wiki/Writing-Diet-Plugins)
 
 ### Plugins
-- [Plugin Directory](https://github.com/adamhalasz/diet/wiki/Plugins)
+- [Plugin Directory](https://github.com/adamhalasz/diet/wiki/Plugin-Directory)
 
 
 ### Other
