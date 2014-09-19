@@ -7,13 +7,13 @@ mkdir project
 cd project
 ```
 
-## Install dependencies
+### Install dependencies
 I'm using `diet-ect` as the template engine:
 ```
 npm install diet-ect
 ```
 
-## index.js
+### index.js
 Now create an `index.js` file in your project:
 ```js
 // ~/project/index.js
@@ -40,7 +40,7 @@ app.get('/', function($){
 })
 ```
 
-## index.html
+### index.html
 By default `diet-ect` serves files from the `yourProject/static` folder. Create the `/static` folder in your project and add also add an `index.html` file. *(/project/static/index.html)*
 ```html
 <!DOCTYPE html>
@@ -54,7 +54,7 @@ By default `diet-ect` serves files from the `yourProject/static` folder. Create 
 </html>
 ```
 
-## Run your app
+### Run your app
 Open your terminal and run the app with node. Then open your browser and see the working site on `http://localhost:8000/`
 ```
 node index.js
