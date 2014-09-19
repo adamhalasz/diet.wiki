@@ -1,3 +1,3 @@
-# - [Tutorials](https://github.com/adamhalasz/diet/wiki/Tutorials)
-# - [Plugins](https://github.com/adamhalasz/diet/wiki/Plugins)
-# - [Todos](https://github.com/adamhalasz/diet/wiki/Todos)
+- [Writing Diet Plugins](https://github.com/adamhalasz/diet/wiki/Writing-Diet-Plugins)
+- [Plugins Directory](https://github.com/adamhalasz/diet/wiki/Plugins)
+- [Todos](https://github.com/adamhalasz/diet/wiki/Todos)
