@@ -1,5 +1,5 @@
 ### Create a new Folder somewhere on your machine:
-```
+```bash
 ## create the folder
 mkdir project
 
