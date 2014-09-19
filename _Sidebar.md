@@ -1,1 +1,1 @@
-More tutorials and examples are coming.
+More tutorials and examples are coming soon.
