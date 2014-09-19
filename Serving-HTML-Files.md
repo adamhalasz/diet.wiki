@@ -1,6 +1,3 @@
-## **Hello HTML!**
-![Complete Hello World example with HTML Template][4]
-
 Setup a new project in **/project/index.js**
 ```js
 // Require Diet
