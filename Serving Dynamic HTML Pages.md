@@ -1,4 +1,4 @@
-## Create a new Folder somewhere on your machine:
+### Create a new Folder somewhere on your machine:
 ```
 ## create the folder
 mkdir project
