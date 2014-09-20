@@ -1,5 +1,5 @@
 ### Tutorials
-- [Domains](https://github.com/adamhalasz/diet/wiki/Domains-with-new-server())
+- [Domains with new server()](https://github.com/adamhalasz/diet/wiki/Domains-with-new-server())
 - [Routing](https://github.com/adamhalasz/diet/wiki/Routing)
 - [The Signal $](https://github.com/adamhalasz/diet/wiki/The-Signal-($))
 - [Serving Dynamic HTML Pages](https://github.com/adamhalasz/diet/wiki/Serving-Dynamic-HTML-Pages)
