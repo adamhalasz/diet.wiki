@@ -1,13 +1,11 @@
-In some cases you might want to serve multiple domains with the same node.js application. Diet handles this beautifully. 
-
-
-## **Simple Single Domain:**
+## **Single Domain:**
 ```js
 var app = new server()
 app.domain('http://yourDomain.com/') // <-- ! full url required
 app.start()
 ```
 ## **Multiple Domains on the same and different Ports:**
+In some cases you might want to serve multiple domains with the same node.js application. Diet handles this beautifully. 
 ```js
 // Diet
 var server = require('diet')
@@ -37,7 +35,7 @@ other.get('/', function($){
 })
 ```
 
-## **Domain Methods**
+## **Methods returned by `new server()`**
 
 | Method | Description |
 | :------------ | :------------  
